@@ -490,3 +490,64 @@ footer {
     color: #55743b;
     font-weight: 600;
 }
+
+/* DARK MODE */
+
+body.dark-mode {
+    background-color: #181818;
+    color: #f5eee2;
+}
+
+body.dark-mode nav {
+    background-color: #111111;
+}
+
+body.dark-mode section,
+body.dark-mode .page-container,
+body.dark-mode .about-section {
+    background-color: #242424;
+    color: #f5eee2;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: #d6ad60;
+}
+
+body.dark-mode p,
+body.dark-mode td,
+body.dark-mode li {
+    color: #f5eee2;
+}
+
+body.dark-mode a {
+    color: #e6c477;
+}
+
+body.dark-mode footer {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #292929;
+    color: white;
+    border: 1px solid #777777;
+}
+
+body.dark-mode .gallery-card {
+    background-color: #292929;
+    color: white;
+}
+
+#darkModeToggle {
+    background-color: #d6ad60;
+    color: #181818;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
