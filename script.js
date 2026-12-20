@@ -1,10 +1,10 @@
 
-// Contact Form Functionality
 document.addEventListener("DOMContentLoaded", function () {
 
     const contactForm = document.getElementById("contactForm");
+    const formMessage = document.getElementById("formMessage");
 
-    if (contactForm) {
+    if (contactForm && formMessage) {
 
         contactForm.addEventListener("submit", function (event) {
 
@@ -15,18 +15,21 @@ document.addEventListener("DOMContentLoaded", function () {
             const subject = document.getElementById("subject").value.trim();
             const message = document.getElementById("message").value.trim();
 
-            const formMessage = document.getElementById("formMessage");
-
             if (!name || !email || !subject || !message) {
-                formMessage.textContent = "Please fill in all the fields.";
+                formMessage.textContent = "Please fill in all fields.";
+                formMessage.style.color = "red";
                 return;
             }
 
             formMessage.textContent =
-                "Thank you, " + name + "! Your message has been received (demo).";
+                "Message sent successfully! Thank you, " + name + ". I will contact you soon.";
+
+            formMessage.style.color = "green";
+            formMessage.style.fontWeight = "bold";
 
             contactForm.reset();
         });
+
     }
 
 });
